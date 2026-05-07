@@ -1,0 +1,235 @@
+{
+  "nav": {
+    "home": "Home",
+    "menu": "Speisekarte",
+    "about": "Über Uns",
+    "contact": "Kontakt",
+    "reserve": "Reservieren"
+  },
+  "hero": {
+    "welcome": "Willkommen bei",
+    "subtitle": "Vietnamese Kitchen",
+    "desc": "Authentische vietnamesische Familienküche in Forchheim.",
+    "desc2": "Frische Zutaten, überlieferte Rezepte, mit Herz gekocht.",
+    "cta_menu": "Speisekarte",
+    "cta_reserve": "Tisch reservieren"
+  },
+  "highlights": {
+    "label": "Unsere Küche",
+    "title": "Geschmack, der verbindet",
+    "desc": "Von den Straßen Hanois bis in unser Restaurant in Forchheim — jedes Gericht erzählt eine Geschichte unserer Familie.",
+    "pho_title": "Phở Bò",
+    "pho_desc": "Unsere Signature-Suppe: 12 Stunden gekochte Rinderbrühe mit Reisnudeln, frischen Kräutern und zartem Rindfleisch.",
+    "goi_title": "Gỏi Cuốn",
+    "goi_desc": "Handgerollte Sommerrollen mit Garnelen, Reisnudeln und frischen Kräutern — leicht, frisch, unwiderstehlich.",
+    "family_title": "Family Dinner",
+    "family_desc": "Teilt die Vielfalt Vietnams: Unser Family-Menü bringt die ganze Bandbreite auf euren Tisch."
+  },
+  "about_teaser": {
+    "label": "Unsere Geschichte",
+    "title_line1": "Anh & Em —",
+    "title_line2": "Bruder & Schwester",
+    "p1": "Aufgewachsen zwischen zwei Welten, vereint durch die Liebe zur vietnamesischen Küche unserer Eltern. Jedes Gericht auf unserer Karte ist ein Stück Familiengeschichte — von der Pho unserer Großmutter bis zu den Kreationen, die wir hier in Forchheim perfektioniert haben.",
+    "p2": "Bei uns isst man nicht allein. Unsere Gerichte sind zum Teilen gemacht — genau wie zu Hause in Vietnam.",
+    "link": "Mehr erfahren",
+    "photo_label": "Familienfoto"
+  },
+  "testimonials": {
+    "label": "Stimmen unserer Gäste",
+    "title": "Was unsere Gäste sagen",
+    "items": [
+      {
+        "name": "Familie Weber",
+        "text": "Das beste vietnamesische Essen in der Region! Die Pho ist wie in Saigon — wir kommen jede Woche."
+      },
+      {
+        "name": "Thi Nguyen",
+        "text": "Endlich authentische vietnamesische Küche in Forchheim. Fühlt sich an wie bei meiner Oma zu Hause."
+      },
+      {
+        "name": "Marco & Lisa",
+        "text": "Perfekt für Familienessen. Die Kinder lieben die Sommerrollen und wir die Pho. Immer freundlich und liebevoll."
+      }
+    ]
+  },
+  "instagram": {
+    "label": "Folgt uns",
+    "title": "Auf Instagram",
+    "desc": "Einblicke in unsere Küche, neue Gerichte und Momente aus dem Restaurant — folgt uns auf Instagram."
+  },
+  "cta": {
+    "title_line1": "Kommt vorbei —",
+    "title_line2": "wir kochen für euch.",
+    "desc": "Reserviert einen Tisch oder schaut einfach spontan vorbei. Wir freuen uns auf euch.",
+    "reserve": "Tisch reservieren",
+    "menu": "Speisekarte ansehen"
+  },
+  "menu_page": {
+    "label": "Unsere Karte",
+    "title": "Speisekarte",
+    "allergy_note": "Alle Preise verstehen sich inkl. der gesetzlichen MwSt. Bitte informiert uns über Allergien und Unverträglichkeiten.",
+    "vegan_label": "Vegetarisch / Vegan",
+    "spicy_label": "Schärfegrad",
+    "lunch_note": "Nur Di.–Sa. von 11:00–15:00 Uhr. Mit Suppe oder Frühlingsrollen als Vorspeise.",
+    "allergen_note": "Gerichte mit Geschmacksverstärkern können Sie sich bei Bestellung informieren lassen.",
+    "allergens": "1 Weizenmehl · 2 Krebstiere · 3 Eier · 4 Fisch, Austern-Soße · 5 Erdnüsse · 6 Soja · 7 Milch und Milchprodukte · 8 Geschmacksverstärker (u.a. Natriumglutamat)",
+    "categories": {
+      "lunch": "Mittagsmenü",
+      "soups": "Suppen",
+      "salads": "Salate",
+      "streetfood": "Street Food",
+      "specialties": "Spezialitäten",
+      "vegetarian": "Vegetarisch",
+      "chicken": "Hähnchen",
+      "pork": "Schwein",
+      "beef": "Rind",
+      "duck": "Ente",
+      "seafood": "Meeresfrüchte",
+      "desserts": "Nachspeisen"
+    },
+    "items": {
+      "sup_wan_tan": { "name": "Súp Wán Tán", "desc": "Suppe mit Hackfleisch-Teigtaschen" },
+      "sup_tom_chua": { "name": "Súp Tôm Chua", "desc": "Garnelensuppe, süß-sauer und pikant" },
+      "sup_mien_ga": { "name": "Súp Miến Gà", "desc": "Glasnudelsuppe mit Hühnerfleisch" },
+      "sup_ga_chua": { "name": "Súp Gà Chua", "desc": "Hühnersuppe mit Zitronengras und Kokosmilch" },
+
+      "goi_chay": { "name": "Gỏi Chay", "desc": "Veganer gemischter Salat mit Hülsenfrüchten und Fisch-Soße" },
+      "goi_mien_pha": { "name": "Gỏi Miến Pha", "desc": "Glasnudelsalat mit Garnelen und Schweinefleisch nach Hausart" },
+      "goi_xoai_tom": { "name": "Gỏi Xoài", "desc": "Frischer Mango-Salat mit Garnelen und Fisch-Soße" },
+      "goi_xoai_ga": { "name": "Gỏi Xoài", "desc": "Mango-Salat mit Hähnchenstücken, Garnelen und Fisch-Soße" },
+      "goi_du_du": { "name": "Gỏi Đu Đủ", "desc": "Papaya-Salat mit Rindfleisch, Kräutern und Limetten-Fisch-Soße" },
+
+      "cha_gio_chay": { "name": "Chả Giò Chay", "desc": "4 Vietnamesische Frühlingsrollen (vegetarisch) mit süß-saurer Fisch-Soße" },
+      "cha_gio_vn": { "name": "Chả Giò Việt Nam", "desc": "3 Vietnamesische Frühlingsrollen mit Garnelen-Fisch-Soße" },
+      "ga_sate": { "name": "Gà Saté", "desc": "3 Hähnchenspieße mit Erdnuss-Soße" },
+      "tom_sate": { "name": "Tôm Saté", "desc": "3 Garnelenspieße mit Erdnuss-Soße" },
+      "wan_tan_chien": { "name": "Wán Tán Chiên", "desc": "6 Stück frittierte Wan-Tan mit Hackfleisch gefüllt" },
+      "chao_tom": { "name": "Chạo Tôm", "desc": "2 Garnelen am Zuckerrohr gegrillt mit Kräutern und Dip-Soße" },
+      "sui_mao_nuong": { "name": "Sủi Mào Nướng", "desc": "Gebratene Dumplings" },
+      "goi_cuon": { "name": "Gỏi Cuốn", "desc": "3 Sommerrollen mit Schweinefleisch, Garnelen, Kräutern und Erdnuss-Soße" },
+      "cha_gio_chay_v": { "name": "Chả Giò Chay V", "desc": "3 Vegetarische Frühlingsrollen mit Erdnuss-Soße" },
+      "goi_cuon_chay": { "name": "Gỏi Cuốn Chay", "desc": "3 Vegane Sommerrollen mit Erdnuss-Soße" },
+
+      "bun_bo_nuong": { "name": "Bún Bò Nướng", "desc": "Gegrilltes Rindfleisch auf Glasnudelsalat mit Gemüse, Kräutern, Erdnüssen und Fisch-Soße" },
+      "bun_cha_gio": { "name": "Bún Chả Giò", "desc": "Gegrilltes Schweinefleisch mit Frühlingsrollen, Reisnudeln, Gemüse, Kräutern und Fisch-Soße" },
+      "pho_bo": { "name": "Phở Bò", "desc": "Rindfleischsuppe mit Reisnudeln nach traditioneller Art, Zwiebeln und frischen Kräutern" },
+      "hu_tieu": { "name": "Hủ Tiếu", "desc": "Nudelsuppe mit Schweinefleisch, Garnelen, Frühlingsrollen und Sprossen" },
+      "bun_bo_hue": { "name": "Bún Bò Huế", "desc": "Scharfe Rindfleischsuppe aus Zentralvietnam mit Reisnudeln, Chili, Sprossen und Broccoli" },
+
+      "hu_tieu_chay": { "name": "Hủ Tiếu xào chua ngọt", "desc": "Tofu mit Tomaten, Ananas und Frischem Gemüse in süß-saurer Soße" },
+      "rau_xao_chay": { "name": "Rau xào Chay", "desc": "Gebratenes saisonales Gemüse mit Tofu und frischen Kräutern" },
+      "mi_xao_chay_v": { "name": "Mì xào Chay", "desc": "Gebratene Nudeln mit Tofu und Frischem Gemüse" },
+      "tofu_curry": { "name": "Tofu Curry", "desc": "Tofu mit Frischem Gemüse in Kokos-Curry-Soße. Serviert mit Reis" },
+
+      "ga_cari": { "name": "Gà Cari", "desc": "Paniertes Hähnchen mit Frischem Gemüse in Kokosmilch-Curry-Soße und Zitronengras. Serviert mit Reis" },
+      "ga_chua_ngot": { "name": "Gà chiên chua ngọt", "desc": "Paniertes Hähnchenfleisch mit Gemüse, Ananas, Ingwer und süß-saurer Soße. Serviert mit Reis" },
+      "ga_thap_cam": { "name": "Gà xào rau thập cẩm", "desc": "Hähnchenfleisch mit Frischem Gemüse in Austernsoße. Serviert mit Reis" },
+      "mi_xao_ga": { "name": "Mì xào Gà", "desc": "Gebratene Nudeln mit Hühnchenfleischstreifen, Frischem Gemüse, Curry und Zwiebeln" },
+
+      "heo_bat_bao": { "name": "Heo xào Bắt Bảo", "desc": "Schweinefleisch mit Frischem Gemüse und Ingwer in Hoisin-Soße. Serviert mit Reis" },
+      "heo_thap_cam": { "name": "Heo xào Thập Cẩm", "desc": "Gebratenes Schweinefleisch mit Frischem Gemüse und Austernsoße. Serviert mit Reis" },
+
+      "bo_bat_bao": { "name": "Bò xào Bắt Bảo", "desc": "Rindfleisch mit Frischem Gemüse, Ingwer und Frühlingszwiebeln in Hoisin-Soße. Serviert mit Reis" },
+      "bo_thap_cam": { "name": "Bò xào rau thập cẩm", "desc": "Rindfleisch mit Frischem Gemüse und Austernsoße. Serviert mit Reis" },
+
+      "vit_cari": { "name": "Vịt/Gà Cari", "desc": "Knusprig gebratene Ente oder paniertes Hähnchen mit Frischem Gemüse in Kokosmilch-Curry-Soße und Zitronengras. Serviert mit Reis" },
+      "vit_chua_ngot": { "name": "Vịt chua ngọt", "desc": "Knusprig gebratene Ente mit Frischem Gemüse, Ananas und Ingwer in süß-saurer Soße. Serviert mit Reis" },
+      "vit_dau_phong": { "name": "Vịt sốt Dầu Phộng", "desc": "Knusprig gebratene Ente mit Cashew-Nüssen, Frischem Gemüse, Erdnuss- und Saté-Soße. Serviert mit Reis" },
+      "mi_vit": { "name": "Mì Vịt", "desc": "Knusprig gebratene Ente auf Nudeln mit Frischem Gemüse, Curry und Zwiebeln" },
+      "vit_mango": { "name": "Vịt Mango", "desc": "Knusprig gebratene Ente in hausgemachter Mango-Sauce mit Frischem Gemüse" },
+      "vit_thap_cam": { "name": "Vịt Thập Cẩm", "desc": "Knusprig gebratene Ente mit Frischem Gemüse in Austern-Soße. Serviert mit Reis" },
+      "vit_bat_bao": { "name": "Vịt Bắt Bảo", "desc": "Knusprig gebratene Ente mit Frischem Gemüse in Hoisin-Soße. Serviert mit Reis" },
+
+      "chum_chep": { "name": "Chưm Chép xào", "desc": "Muscheln mit Chili, Basilikum, Broccoli, Frühlingszwiebeln, Knoblauch und Fisch-Soße. Serviert mit Reis" },
+      "tom_chua_ngot": { "name": "Tôm chiên chua ngọt", "desc": "Panierte Riesengarnelen in süß-saurer Soße nach Hausart. Serviert mit Reis" },
+      "do_bien": { "name": "Đồ Biển", "desc": "Meeresfrüchte (Garnelen, Tintenfisch, Fischbällchen, Muscheln) mit Gemüse, Sambal, Ingwer und Nudel-Soße. Serviert mit Reis" },
+
+      "chuoi_chien": { "name": "Chuối chiên", "desc": "Gebackene Banane" },
+      "chuoi_dua": { "name": "Chuối chiên nước dừa", "desc": "Gebackene Banane mit Kokosmilch" },
+      "dua_chien": { "name": "Dừa chiên", "desc": "Gebackene Pfirsiche" },
+
+      "m_mi_xao_chay": { "name": "Mì xào Chay", "desc": "Jade Nudeln mit Tofu und Frischem Gemüse (vegetarisch)" },
+      "m_mi_xao_ga": { "name": "Mì xào Gà", "desc": "Jade Nudeln mit Hühnchenfleisch, Gemüse, Curry und Zwiebeln" },
+      "m_pho_xao_ga": { "name": "Phở xào Gà", "desc": "Reis-Bandnudeln mit Hühnerfleisch, Gemüse, Curry und Zwiebeln" },
+      "m_com_chien_ga": { "name": "Cơm chiên Gà", "desc": "Gebratener Reis mit Hühnchenfleisch, Gemüse, Ei und Zwiebeln" },
+      "m_ga_cari": { "name": "Gà Cari", "desc": "Hähnchen-Curry mit Gemüse und Zitronengras. Serviert mit Reis" },
+      "m_ga_chua_ngot": { "name": "Gà chiên chua ngọt", "desc": "Paniertes Hähnchenfleisch mit Gemüse, Ananas, Ingwer und süß-saurer Soße, mit Reis" },
+      "m_ga_thap_cam": { "name": "Gà xào rau thập cẩm", "desc": "Hähnchenfleisch mit Gemüse in Austernsoße mit Reis" },
+      "m_ga_bat_bao": { "name": "Gà xào Bắt Bảo", "desc": "Hähnchenfleisch mit Frischem Gemüse und Ingwer in Hoisin-Soße, mit Reis" },
+      "m_bo_thap_cam": { "name": "Bò xào rau thập cẩm", "desc": "Rindfleisch mit Gemüse in Austernsoße mit Reis" },
+      "m_vit_thap_cam": { "name": "Vịt Thập Cẩm", "desc": "Ente mit Frischem Gemüse und Austernsoße, serviert mit Reis" },
+      "m_vit_cari": { "name": "Vịt/Gà Cari", "desc": "Knusprig gebratene Ente oder paniertes Hähnchen in Curry-Soße. Serviert mit Reis" },
+      "m_vit_bat_bao": { "name": "Vịt Bắt Bảo", "desc": "Ente mit Frischem Gemüse, Pilzen und Ingwer in Hoisin-Soße, mit Reis" },
+      "m_vit_chua_ngot": { "name": "Vịt chua ngọt", "desc": "Ente mit Gemüse, Ananas, Ingwer und süß-saurer Soße, mit Reis" }
+    }
+  },
+  "about_page": {
+    "label": "Unsere Geschichte",
+    "title": "Über Uns",
+    "meaning_label": "Die Bedeutung",
+    "meaning_title": "Anh & Em",
+    "meaning_subtitle": "Bruder & Schwester",
+    "story_p1": "Der Name unseres Restaurants steht für das, was uns ausmacht: Familie. 'Anh' bedeutet älterer Bruder, 'Em' jüngere Schwester — zusammen stehen wir für die untrennbare Verbindung zwischen Geschwistern, zwischen Tradition und Moderne, zwischen Vietnam und unserer Heimat Forchheim.",
+    "story_p2": "Unsere Eltern kamen in den 80er Jahren nach Deutschland und brachten die Aromen ihrer Heimat mit. Am Familientisch lernten wir, dass gutes Essen mehr ist als Nahrung — es ist Liebe, Erinnerung und Zusammengehörigkeit.",
+    "story_p3": "Mit Anh&Em möchten wir genau dieses Gefühl an euch weitergeben: authentisch, ehrlich und von Herzen.",
+    "photo_label": "Restaurant-Foto",
+    "values_label": "Was uns ausmacht",
+    "values_title": "Unsere Werte",
+    "values": [
+      { "title": "Frische Zutaten", "desc": "Wir beziehen unsere Kräuter und Gemüse täglich frisch. Keine Konservierungsstoffe, keine Geschmacksverstärker — nur ehrliches Essen.", "icon": "🌿" },
+      { "title": "Familienrezepte", "desc": "Unsere Rezepte stammen aus drei Generationen. Von unserer Großmutter in Saigon bis zu unserem Herd in Forchheim.", "icon": "📖" },
+      { "title": "Gemeinsam genießen", "desc": "Vietnamesisches Essen ist zum Teilen da. Unsere Gerichte bringen Menschen zusammen — genau wie ein Familienessen.", "icon": "🤝" },
+      { "title": "Handgemacht", "desc": "Jede Sommerrolle wird von Hand gerollt, jede Brühe stundenlang gekocht. Das schmeckt man.", "icon": "👐" }
+    ],
+    "philosophy_label": "Unsere Philosophie",
+    "philosophy_title": "Vom Herzen auf den Teller",
+    "philosophy_p1": "In der vietnamesischen Küche geht es um Balance: süß und sauer, scharf und mild, knusprig und weich. Wir kochen so, wie wir es von unseren Eltern gelernt haben — mit Geduld, Sorgfalt und den besten Zutaten, die wir finden können. Unsere Pho-Brühe kocht über 12 Stunden, unsere Sommerrollen werden nach jeder Bestellung frisch gerollt, und unsere Kräuter kommen täglich frisch auf den Tisch.",
+    "philosophy_p2": "Wir glauben: Wenn man mit Liebe kocht, schmeckt man es."
+  },
+  "contact_page": {
+    "label": "Besucht uns",
+    "title": "Kontakt",
+    "find_us_label": "So findet ihr uns",
+    "find_us_title": "Anfahrt & Kontakt",
+    "address_label": "Adresse",
+    "phone_label": "Telefon",
+    "email_label": "E-Mail",
+    "hours_label": "Öffnungszeiten",
+    "hours": [
+      { "day": "Montag", "time": "Ruhetag" },
+      { "day": "Dienstag – Freitag", "time": "11:30 – 14:30 & 17:30 – 22:00" },
+      { "day": "Samstag", "time": "12:00 – 22:00" },
+      { "day": "Sonntag & Feiertage", "time": "12:00 – 21:00" }
+    ],
+    "closed": "Ruhetag",
+    "map_label": "Google Maps Karte",
+    "social_label": "Social Media",
+    "social_cta": "Folgt uns auf Instagram",
+    "reserve_label": "Reservierung",
+    "reserve_title": "Tisch reservieren",
+    "reserve_desc": "Reserviert euren Tisch bequem online oder ruft uns einfach an.",
+    "form": {
+      "name": "Name",
+      "email": "E-Mail",
+      "phone": "Telefon",
+      "date": "Datum",
+      "time": "Uhrzeit",
+      "guests": "Personen",
+      "person": "Person",
+      "persons": "Personen",
+      "message": "Nachricht",
+      "message_placeholder": "Besondere Wünsche, Allergien, Anlass...",
+      "submit": "Reservierung anfragen"
+    },
+    "success_title": "Vielen Dank!",
+    "success_desc": "Wir haben eure Anfrage erhalten und melden uns in Kürze."
+  },
+  "footer": {
+    "desc": "Authentische vietnamesische Familienküche in Forchheim. Frisch zubereitet, mit Liebe serviert.",
+    "nav_label": "Navigation",
+    "contact_label": "Kontakt",
+    "rights": "Alle Rechte vorbehalten.",
+    "imprint": "Impressum",
+    "privacy": "Datenschutz"
+  }
+}

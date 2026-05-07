@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+:root {
+  --color-cream: #FAF6EE;
+  --color-rice: #F5F0E8;
+  --color-charcoal: #1A1714;
+  --color-charcoal-light: #2D2A25;
+  --color-amber: #C41E2A;
+  --color-amber-light: #E04450;
+  --color-amber-dark: #9B1520;
+  --color-terracotta: #D94050;
+  --color-herb: #5A7247;
+  --color-herb-light: #7A9466;
+  --color-warm-gray: #8A8278;
+  --color-border: #3A3632;
+}
+
+@theme inline {
+  --color-cream: var(--color-cream);
+  --color-rice: var(--color-rice);
+  --color-charcoal: var(--color-charcoal);
+  --color-charcoal-light: var(--color-charcoal-light);
+  --color-amber: var(--color-amber);
+  --color-amber-light: var(--color-amber-light);
+  --color-amber-dark: var(--color-amber-dark);
+  --color-terracotta: var(--color-terracotta);
+  --color-herb: var(--color-herb);
+  --color-herb-light: var(--color-herb-light);
+  --color-warm-gray: var(--color-warm-gray);
+  --color-border: var(--color-border);
+  --font-display: var(--font-cormorant);
+  --font-body: var(--font-karla);
+}
+
+body {
+  background: var(--color-charcoal);
+  color: var(--color-cream);
+}
+
+/* Grain texture overlay */
+.grain::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+  opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+}
+
+/* Vietnamese decorative pattern — dark version */
+.viet-pattern {
+  background-image: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 10px,
+    rgba(196, 30, 42, 0.03) 10px,
+    rgba(196, 30, 42, 0.03) 11px
+  );
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Selection color */
+::selection {
+  background: rgba(196, 30, 42, 0.3);
+  color: var(--color-cream);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-charcoal);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-charcoal-light);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-amber);
+}

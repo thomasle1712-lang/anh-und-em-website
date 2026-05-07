@@ -1,0 +1,235 @@
+{
+  "nav": {
+    "home": "Trang chủ",
+    "menu": "Thực đơn",
+    "about": "Về chúng tôi",
+    "contact": "Liên hệ",
+    "reserve": "Đặt bàn"
+  },
+  "hero": {
+    "welcome": "Chào mừng đến với",
+    "subtitle": "Vietnamese Kitchen",
+    "desc": "Ẩm thực gia đình Việt Nam chính thống tại Forchheim.",
+    "desc2": "Nguyên liệu tươi, công thức gia truyền, nấu bằng cả trái tim.",
+    "cta_menu": "Xem thực đơn",
+    "cta_reserve": "Đặt bàn"
+  },
+  "highlights": {
+    "label": "Bếp của chúng tôi",
+    "title": "Hương vị kết nối",
+    "desc": "Từ những con phố Hà Nội đến nhà hàng của chúng tôi ở Forchheim — mỗi món ăn đều kể câu chuyện của gia đình.",
+    "pho_title": "Phở Bò",
+    "pho_desc": "Món đặc trưng: nước dùng bò ninh 12 tiếng cùng bánh phở, rau thơm tươi và thịt bò mềm.",
+    "goi_title": "Gỏi Cuốn",
+    "goi_desc": "Gỏi cuốn tôm cuốn tay với bún, rau thơm tươi — thanh nhẹ, tươi mát, hấp dẫn.",
+    "family_title": "Bữa cơm gia đình",
+    "family_desc": "Cùng chia sẻ sự đa dạng của ẩm thực Việt: thực đơn gia đình mang trọn hương vị lên bàn ăn."
+  },
+  "about_teaser": {
+    "label": "Câu chuyện của chúng tôi",
+    "title_line1": "Anh & Em —",
+    "title_line2": "Anh chị em",
+    "p1": "Lớn lên giữa hai thế giới, gắn kết bằng tình yêu ẩm thực Việt Nam của ba mẹ. Mỗi món ăn trong thực đơn là một phần lịch sử gia đình — từ nồi phở của bà ngoại đến những sáng tạo mà chúng tôi hoàn thiện ở Forchheim.",
+    "p2": "Ở đây, không ai ăn một mình. Các món ăn của chúng tôi được làm để chia sẻ — đúng như ở nhà tại Việt Nam.",
+    "link": "Tìm hiểu thêm",
+    "photo_label": "Ảnh gia đình"
+  },
+  "testimonials": {
+    "label": "Cảm nhận của thực khách",
+    "title": "Thực khách nói gì",
+    "items": [
+      {
+        "name": "Gia đình Weber",
+        "text": "Đồ ăn Việt Nam ngon nhất vùng! Phở ngon như ở Sài Gòn — tuần nào chúng tôi cũng đến."
+      },
+      {
+        "name": "Thi Nguyễn",
+        "text": "Cuối cùng cũng có ẩm thực Việt chính thống ở Forchheim. Cảm giác như được ăn cơm bà ngoại nấu."
+      },
+      {
+        "name": "Marco & Lisa",
+        "text": "Hoàn hảo cho bữa cơm gia đình. Bọn trẻ mê gỏi cuốn còn chúng tôi mê phở. Luôn thân thiện và ấm áp."
+      }
+    ]
+  },
+  "instagram": {
+    "label": "Theo dõi",
+    "title": "Trên Instagram",
+    "desc": "Hậu trường bếp, món mới và khoảnh khắc từ nhà hàng — theo dõi chúng tôi trên Instagram."
+  },
+  "cta": {
+    "title_line1": "Ghé thăm chúng tôi —",
+    "title_line2": "chúng tôi nấu cho bạn.",
+    "desc": "Đặt bàn trước hoặc ghé bất cứ lúc nào. Chúng tôi luôn chào đón bạn.",
+    "reserve": "Đặt bàn",
+    "menu": "Xem thực đơn"
+  },
+  "menu_page": {
+    "label": "Thực đơn",
+    "title": "Thực đơn",
+    "allergy_note": "Tất cả các món ăn được chế biến tươi. Vui lòng cho chúng tôi biết về dị ứng hoặc kiêng kỵ.",
+    "vegan_label": "Chay / Thuần chay",
+    "spicy_label": "Độ cay",
+    "lunch_note": "Chỉ Thứ Ba–Thứ Bảy từ 11:00–15:00. Kèm canh hoặc chả giò khai vị.",
+    "allergen_note": "Vui lòng hỏi nhân viên về thông tin chất gây dị ứng khi gọi món.",
+    "allergens": "1 Bột mì · 2 Giáp xác · 3 Trứng · 4 Cá, dầu hào · 5 Đậu phộng · 6 Đậu nành · 7 Sữa · 8 Chất tăng vị (bột ngọt)",
+    "categories": {
+      "lunch": "Cơm trưa",
+      "soups": "Canh",
+      "salads": "Gỏi",
+      "streetfood": "Street Food",
+      "specialties": "Đặc sản",
+      "vegetarian": "Chay",
+      "chicken": "Gà",
+      "pork": "Heo",
+      "beef": "Bò",
+      "duck": "Vịt",
+      "seafood": "Hải sản",
+      "desserts": "Tráng miệng"
+    },
+    "items": {
+      "sup_wan_tan": { "name": "Súp Wán Tán", "desc": "Súp với hoành thánh nhân thịt heo" },
+      "sup_tom_chua": { "name": "Súp Tôm Chua", "desc": "Súp tôm chua cay" },
+      "sup_mien_ga": { "name": "Súp Miến Gà", "desc": "Súp miến gà" },
+      "sup_ga_chua": { "name": "Súp Gà Chua", "desc": "Súp gà nấu sả và nước cốt dừa" },
+
+      "goi_chay": { "name": "Gỏi Chay", "desc": "Gỏi chay trộn với đậu và nước mắm" },
+      "goi_mien_pha": { "name": "Gỏi Miến Pha", "desc": "Gỏi miến với tôm và thịt heo kiểu nhà" },
+      "goi_xoai_tom": { "name": "Gỏi Xoài", "desc": "Gỏi xoài xanh với tôm và nước mắm" },
+      "goi_xoai_ga": { "name": "Gỏi Xoài", "desc": "Gỏi xoài với gà, tôm và nước mắm" },
+      "goi_du_du": { "name": "Gỏi Đu Đủ", "desc": "Gỏi đu đủ với thịt bò, rau thơm và nước mắm chanh" },
+
+      "cha_gio_chay": { "name": "Chả Giò Chay", "desc": "4 chả giò chay với nước mắm chua ngọt" },
+      "cha_gio_vn": { "name": "Chả Giò Việt Nam", "desc": "3 chả giò Việt Nam với nước mắm tôm" },
+      "ga_sate": { "name": "Gà Saté", "desc": "3 xiên gà nướng với sốt đậu phộng" },
+      "tom_sate": { "name": "Tôm Saté", "desc": "3 xiên tôm nướng với sốt đậu phộng" },
+      "wan_tan_chien": { "name": "Wán Tán Chiên", "desc": "6 hoành thánh chiên giòn nhân thịt" },
+      "chao_tom": { "name": "Chạo Tôm", "desc": "2 tôm cuốn mía nướng với rau thơm và nước chấm" },
+      "sui_mao_nuong": { "name": "Sủi Mào Nướng", "desc": "Sủi cảo chiên giòn" },
+      "goi_cuon": { "name": "Gỏi Cuốn", "desc": "3 gỏi cuốn tôm thịt với rau thơm và sốt đậu phộng" },
+      "cha_gio_chay_v": { "name": "Chả Giò Chay V", "desc": "3 chả giò chay với sốt đậu phộng" },
+      "goi_cuon_chay": { "name": "Gỏi Cuốn Chay", "desc": "3 gỏi cuốn chay với sốt đậu phộng" },
+
+      "bun_bo_nuong": { "name": "Bún Bò Nướng", "desc": "Bò nướng trên bún trộn với rau, rau thơm, đậu phộng và nước mắm" },
+      "bun_cha_gio": { "name": "Bún Chả Giò", "desc": "Thịt heo nướng với chả giò, bún, rau sống, rau thơm và nước mắm" },
+      "pho_bo": { "name": "Phở Bò", "desc": "Phở bò truyền thống với hành tây và rau thơm tươi" },
+      "hu_tieu": { "name": "Hủ Tiếu", "desc": "Hủ tiếu với thịt heo, tôm, chả giò và giá đỗ" },
+      "bun_bo_hue": { "name": "Bún Bò Huế", "desc": "Bún bò Huế cay với bún, ớt, giá đỗ và bông cải xanh" },
+
+      "hu_tieu_chay": { "name": "Hủ Tiếu xào chua ngọt", "desc": "Đậu hủ với cà chua, dứa và rau tươi sốt chua ngọt" },
+      "rau_xao_chay": { "name": "Rau xào Chay", "desc": "Rau củ theo mùa xào với đậu hủ và rau thơm" },
+      "mi_xao_chay_v": { "name": "Mì xào Chay", "desc": "Mì xào với đậu hủ và rau tươi" },
+      "tofu_curry": { "name": "Tofu Curry", "desc": "Đậu hủ với rau tươi trong sốt cà ri dừa. Ăn kèm cơm" },
+
+      "ga_cari": { "name": "Gà Cari", "desc": "Gà chiên giòn với rau tươi trong sốt cà ri dừa và sả. Ăn kèm cơm" },
+      "ga_chua_ngot": { "name": "Gà chiên chua ngọt", "desc": "Gà chiên bột với rau, dứa, gừng và sốt chua ngọt. Ăn kèm cơm" },
+      "ga_thap_cam": { "name": "Gà xào rau thập cẩm", "desc": "Gà xào với rau tươi và dầu hào. Ăn kèm cơm" },
+      "mi_xao_ga": { "name": "Mì xào Gà", "desc": "Mì xào với gà, rau tươi, cà ri và hành tây" },
+
+      "heo_bat_bao": { "name": "Heo xào Bắt Bảo", "desc": "Thịt heo xào với rau tươi và gừng trong sốt Hoisin. Ăn kèm cơm" },
+      "heo_thap_cam": { "name": "Heo xào Thập Cẩm", "desc": "Thịt heo xào với rau tươi và dầu hào. Ăn kèm cơm" },
+
+      "bo_bat_bao": { "name": "Bò xào Bắt Bảo", "desc": "Thịt bò xào với rau tươi, gừng và hành lá trong sốt Hoisin. Ăn kèm cơm" },
+      "bo_thap_cam": { "name": "Bò xào rau thập cẩm", "desc": "Thịt bò xào với rau tươi và dầu hào. Ăn kèm cơm" },
+
+      "vit_cari": { "name": "Vịt/Gà Cari", "desc": "Vịt chiên giòn hoặc gà chiên bột với rau tươi trong sốt cà ri dừa và sả. Ăn kèm cơm" },
+      "vit_chua_ngot": { "name": "Vịt chua ngọt", "desc": "Vịt chiên giòn với rau tươi, dứa và gừng trong sốt chua ngọt. Ăn kèm cơm" },
+      "vit_dau_phong": { "name": "Vịt sốt Dầu Phộng", "desc": "Vịt chiên giòn với hạt điều, rau tươi, sốt đậu phộng và saté. Ăn kèm cơm" },
+      "mi_vit": { "name": "Mì Vịt", "desc": "Vịt chiên giòn trên mì với rau tươi, cà ri và hành tây" },
+      "vit_mango": { "name": "Vịt Mango", "desc": "Vịt chiên giòn với sốt xoài tự làm và rau tươi" },
+      "vit_thap_cam": { "name": "Vịt Thập Cẩm", "desc": "Vịt chiên giòn với rau tươi và dầu hào. Ăn kèm cơm" },
+      "vit_bat_bao": { "name": "Vịt Bắt Bảo", "desc": "Vịt chiên giòn với rau tươi trong sốt Hoisin. Ăn kèm cơm" },
+
+      "chum_chep": { "name": "Chưm Chép xào", "desc": "Nghêu xào với ớt, húng quế, bông cải xanh, hành lá, tỏi và nước mắm. Ăn kèm cơm" },
+      "tom_chua_ngot": { "name": "Tôm chiên chua ngọt", "desc": "Tôm sú chiên bột trong sốt chua ngọt kiểu nhà. Ăn kèm cơm" },
+      "do_bien": { "name": "Đồ Biển", "desc": "Hải sản (tôm, mực, chả cá, nghêu) xào với rau, sambal, gừng và sốt mì. Ăn kèm cơm" },
+
+      "chuoi_chien": { "name": "Chuối chiên", "desc": "Chuối chiên giòn" },
+      "chuoi_dua": { "name": "Chuối chiên nước dừa", "desc": "Chuối chiên giòn với nước cốt dừa" },
+      "dua_chien": { "name": "Dừa chiên", "desc": "Đào chiên giòn" },
+
+      "m_mi_xao_chay": { "name": "Mì xào Chay", "desc": "Mì ngọc xào với đậu hủ và rau tươi (chay)" },
+      "m_mi_xao_ga": { "name": "Mì xào Gà", "desc": "Mì ngọc xào với gà, rau, cà ri và hành tây" },
+      "m_pho_xao_ga": { "name": "Phở xào Gà", "desc": "Phở xào với gà, rau, cà ri và hành tây" },
+      "m_com_chien_ga": { "name": "Cơm chiên Gà", "desc": "Cơm chiên với gà, rau, trứng và hành tây" },
+      "m_ga_cari": { "name": "Gà Cari", "desc": "Gà cà ri với rau và sả. Ăn kèm cơm" },
+      "m_ga_chua_ngot": { "name": "Gà chiên chua ngọt", "desc": "Gà chiên bột với rau, dứa, gừng và sốt chua ngọt, kèm cơm" },
+      "m_ga_thap_cam": { "name": "Gà xào rau thập cẩm", "desc": "Gà xào với rau trong dầu hào, kèm cơm" },
+      "m_ga_bat_bao": { "name": "Gà xào Bắt Bảo", "desc": "Gà xào với rau tươi và gừng trong sốt Hoisin, kèm cơm" },
+      "m_bo_thap_cam": { "name": "Bò xào rau thập cẩm", "desc": "Bò xào với rau trong dầu hào, kèm cơm" },
+      "m_vit_thap_cam": { "name": "Vịt Thập Cẩm", "desc": "Vịt với rau tươi và dầu hào, kèm cơm" },
+      "m_vit_cari": { "name": "Vịt/Gà Cari", "desc": "Vịt chiên giòn hoặc gà chiên bột trong sốt cà ri. Ăn kèm cơm" },
+      "m_vit_bat_bao": { "name": "Vịt Bắt Bảo", "desc": "Vịt với rau tươi, nấm và gừng trong sốt Hoisin, kèm cơm" },
+      "m_vit_chua_ngot": { "name": "Vịt chua ngọt", "desc": "Vịt với rau, dứa, gừng và sốt chua ngọt, kèm cơm" }
+    }
+  },
+  "about_page": {
+    "label": "Câu chuyện của chúng tôi",
+    "title": "Về chúng tôi",
+    "meaning_label": "Ý nghĩa",
+    "meaning_title": "Anh & Em",
+    "meaning_subtitle": "Anh chị em",
+    "story_p1": "Tên nhà hàng thể hiện điều quan trọng nhất với chúng tôi: gia đình. \"Anh\" là anh trai, \"Em\" là em gái — cùng nhau, chúng tôi tượng trưng cho sợi dây gắn kết không thể tách rời giữa anh chị em, giữa truyền thống và hiện đại, giữa Việt Nam và quê hương Forchheim.",
+    "story_p2": "Ba mẹ chúng tôi đến Đức vào những năm 80 và mang theo hương vị quê nhà. Bên bàn ăn gia đình, chúng tôi học được rằng món ăn ngon không chỉ là thức ăn — đó là tình yêu, kỷ niệm và sự gắn kết.",
+    "story_p3": "Với Anh&Em, chúng tôi muốn truyền tải đúng cảm giác ấy đến bạn: chân thực, chân thành và từ trái tim.",
+    "photo_label": "Ảnh nhà hàng",
+    "values_label": "Điều làm nên chúng tôi",
+    "values_title": "Giá trị của chúng tôi",
+    "values": [
+      { "title": "Nguyên liệu tươi", "desc": "Chúng tôi lấy rau thơm và rau củ tươi mỗi ngày. Không chất bảo quản, không bột ngọt — chỉ có đồ ăn thật.", "icon": "🌿" },
+      { "title": "Công thức gia truyền", "desc": "Công thức nấu ăn của chúng tôi được truyền qua ba thế hệ. Từ bà ngoại ở Sài Gòn đến căn bếp ở Forchheim.", "icon": "📖" },
+      { "title": "Cùng nhau thưởng thức", "desc": "Đồ ăn Việt Nam là để chia sẻ. Các món ăn kết nối mọi người — đúng như bữa cơm gia đình.", "icon": "🤝" },
+      { "title": "Làm thủ công", "desc": "Mỗi cuốn gỏi cuốn đều được cuốn tay, mỗi nồi nước dùng đều ninh hàng giờ. Bạn sẽ cảm nhận được sự khác biệt.", "icon": "👐" }
+    ],
+    "philosophy_label": "Triết lý của chúng tôi",
+    "philosophy_title": "Từ trái tim đến đĩa ăn",
+    "philosophy_p1": "Ẩm thực Việt Nam là sự cân bằng: chua và ngọt, cay và dịu, giòn và mềm. Chúng tôi nấu ăn như cách ba mẹ đã dạy — với sự kiên nhẫn, tỉ mỉ và nguyên liệu tốt nhất. Nước dùng phở ninh hơn 12 tiếng, gỏi cuốn cuốn tươi theo từng đơn, và rau thơm luôn tươi mỗi ngày.",
+    "philosophy_p2": "Chúng tôi tin rằng: khi nấu bằng tình yêu, bạn sẽ cảm nhận được."
+  },
+  "contact_page": {
+    "label": "Ghé thăm chúng tôi",
+    "title": "Liên hệ",
+    "find_us_label": "Cách tìm chúng tôi",
+    "find_us_title": "Đường đi & Liên hệ",
+    "address_label": "Địa chỉ",
+    "phone_label": "Điện thoại",
+    "email_label": "Email",
+    "hours_label": "Giờ mở cửa",
+    "hours": [
+      { "day": "Thứ Hai", "time": "Nghỉ" },
+      { "day": "Thứ Ba – Thứ Sáu", "time": "11:30 – 14:30 & 17:30 – 22:00" },
+      { "day": "Thứ Bảy", "time": "12:00 – 22:00" },
+      { "day": "Chủ Nhật & Ngày lễ", "time": "12:00 – 21:00" }
+    ],
+    "closed": "Nghỉ",
+    "map_label": "Google Maps",
+    "social_label": "Mạng xã hội",
+    "social_cta": "Theo dõi trên Instagram",
+    "reserve_label": "Đặt bàn",
+    "reserve_title": "Đặt bàn",
+    "reserve_desc": "Đặt bàn trực tuyến hoặc gọi điện cho chúng tôi.",
+    "form": {
+      "name": "Họ tên",
+      "email": "Email",
+      "phone": "Điện thoại",
+      "date": "Ngày",
+      "time": "Giờ",
+      "guests": "Số người",
+      "person": "người",
+      "persons": "người",
+      "message": "Lời nhắn",
+      "message_placeholder": "Yêu cầu đặc biệt, dị ứng, dịp kỷ niệm...",
+      "submit": "Gửi yêu cầu đặt bàn"
+    },
+    "success_title": "Cảm ơn bạn!",
+    "success_desc": "Chúng tôi đã nhận được yêu cầu và sẽ phản hồi trong thời gian sớm nhất."
+  },
+  "footer": {
+    "desc": "Ẩm thực gia đình Việt Nam chính thống tại Forchheim. Chế biến tươi, phục vụ bằng tình yêu.",
+    "nav_label": "Điều hướng",
+    "contact_label": "Liên hệ",
+    "rights": "Bảo lưu mọi quyền.",
+    "imprint": "Thông tin pháp lý",
+    "privacy": "Chính sách bảo mật"
+  }
+}

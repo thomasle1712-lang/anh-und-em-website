@@ -1,0 +1,235 @@
+{
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "about": "About Us",
+    "contact": "Contact",
+    "reserve": "Reserve"
+  },
+  "hero": {
+    "welcome": "Welcome to",
+    "subtitle": "Vietnamese Kitchen",
+    "desc": "Authentic Vietnamese family cuisine in Forchheim.",
+    "desc2": "Fresh ingredients, heirloom recipes, cooked with heart.",
+    "cta_menu": "View Menu",
+    "cta_reserve": "Reserve a Table"
+  },
+  "highlights": {
+    "label": "Our Kitchen",
+    "title": "Flavours That Connect",
+    "desc": "From the streets of Hanoi to our restaurant in Forchheim — every dish tells a story of our family.",
+    "pho_title": "Phở Bò",
+    "pho_desc": "Our signature soup: 12-hour simmered beef broth with rice noodles, fresh herbs, and tender beef.",
+    "goi_title": "Gỏi Cuốn",
+    "goi_desc": "Hand-rolled summer rolls with prawns, rice noodles, and fresh herbs — light, fresh, irresistible.",
+    "family_title": "Family Dinner",
+    "family_desc": "Share the diversity of Vietnam: our family menu brings the full range of flavours to your table."
+  },
+  "about_teaser": {
+    "label": "Our Story",
+    "title_line1": "Anh & Em —",
+    "title_line2": "Brother & Sister",
+    "p1": "Growing up between two worlds, united by the love of our parents' Vietnamese cooking. Every dish on our menu is a piece of family history — from our grandmother's Pho to the creations we have perfected here in Forchheim.",
+    "p2": "At our place, no one eats alone. Our dishes are made for sharing — just like at home in Vietnam.",
+    "link": "Learn more",
+    "photo_label": "Family photo"
+  },
+  "testimonials": {
+    "label": "Guest Reviews",
+    "title": "What Our Guests Say",
+    "items": [
+      {
+        "name": "The Weber Family",
+        "text": "The best Vietnamese food in the region! The Pho tastes like Saigon — we come here every week."
+      },
+      {
+        "name": "Thi Nguyen",
+        "text": "Finally authentic Vietnamese cuisine in Forchheim. It feels just like eating at my grandmother's house."
+      },
+      {
+        "name": "Marco & Lisa",
+        "text": "Perfect for family dinners. The kids love the summer rolls and we love the Pho. Always friendly and warm."
+      }
+    ]
+  },
+  "instagram": {
+    "label": "Follow Us",
+    "title": "On Instagram",
+    "desc": "Behind-the-scenes kitchen moments, new dishes, and snapshots from the restaurant — follow us on Instagram."
+  },
+  "cta": {
+    "title_line1": "Come visit —",
+    "title_line2": "we'll cook for you.",
+    "desc": "Reserve a table or just stop by. We look forward to seeing you.",
+    "reserve": "Reserve a Table",
+    "menu": "View Menu"
+  },
+  "menu_page": {
+    "label": "Our Menu",
+    "title": "Menu",
+    "allergy_note": "All prices include VAT. Please let us know about any allergies or dietary requirements.",
+    "vegan_label": "Vegetarian / Vegan",
+    "spicy_label": "Spice level",
+    "lunch_note": "Tue–Sat only, 11:00–15:00. Includes soup or spring rolls as starter.",
+    "allergen_note": "Please ask our staff about allergen information when ordering.",
+    "allergens": "1 Wheat · 2 Crustaceans · 3 Eggs · 4 Fish, oyster sauce · 5 Peanuts · 6 Soy · 7 Milk & dairy · 8 Flavour enhancers (incl. MSG)",
+    "categories": {
+      "lunch": "Lunch Menu",
+      "soups": "Soups",
+      "salads": "Salads",
+      "streetfood": "Street Food",
+      "specialties": "Specialties",
+      "vegetarian": "Vegetarian",
+      "chicken": "Chicken",
+      "pork": "Pork",
+      "beef": "Beef",
+      "duck": "Duck",
+      "seafood": "Seafood",
+      "desserts": "Desserts"
+    },
+    "items": {
+      "sup_wan_tan": { "name": "Súp Wán Tán", "desc": "Soup with minced pork wontons" },
+      "sup_tom_chua": { "name": "Súp Tôm Chua", "desc": "Sweet-and-sour prawn soup, spicy" },
+      "sup_mien_ga": { "name": "Súp Miến Gà", "desc": "Glass noodle soup with chicken" },
+      "sup_ga_chua": { "name": "Súp Gà Chua", "desc": "Chicken soup with lemongrass and coconut milk" },
+
+      "goi_chay": { "name": "Gỏi Chay", "desc": "Vegan mixed salad with pulses and fish sauce" },
+      "goi_mien_pha": { "name": "Gỏi Miến Pha", "desc": "Glass noodle salad with prawns and pork, house style" },
+      "goi_xoai_tom": { "name": "Gỏi Xoài", "desc": "Fresh mango salad with prawns and fish sauce" },
+      "goi_xoai_ga": { "name": "Gỏi Xoài", "desc": "Mango salad with chicken, prawns and fish sauce" },
+      "goi_du_du": { "name": "Gỏi Đu Đủ", "desc": "Papaya salad with beef, herbs and lime fish sauce" },
+
+      "cha_gio_chay": { "name": "Chả Giò Chay", "desc": "4 Vietnamese spring rolls (vegetarian) with sweet-sour fish sauce" },
+      "cha_gio_vn": { "name": "Chả Giò Việt Nam", "desc": "3 Vietnamese spring rolls with prawn fish sauce" },
+      "ga_sate": { "name": "Gà Saté", "desc": "3 chicken skewers with peanut sauce" },
+      "tom_sate": { "name": "Tôm Saté", "desc": "3 prawn skewers with peanut sauce" },
+      "wan_tan_chien": { "name": "Wán Tán Chiên", "desc": "6 deep-fried wontons stuffed with minced pork" },
+      "chao_tom": { "name": "Chạo Tôm", "desc": "2 prawns grilled on sugarcane with herbs and dipping sauce" },
+      "sui_mao_nuong": { "name": "Sủi Mào Nướng", "desc": "Pan-fried dumplings" },
+      "goi_cuon": { "name": "Gỏi Cuốn", "desc": "3 summer rolls with pork, prawns, herbs and peanut sauce" },
+      "cha_gio_chay_v": { "name": "Chả Giò Chay V", "desc": "3 vegetarian spring rolls with peanut sauce" },
+      "goi_cuon_chay": { "name": "Gỏi Cuốn Chay", "desc": "3 vegan summer rolls with peanut sauce" },
+
+      "bun_bo_nuong": { "name": "Bún Bò Nướng", "desc": "Grilled beef on glass noodle salad with vegetables, herbs, peanuts and fish sauce" },
+      "bun_cha_gio": { "name": "Bún Chả Giò", "desc": "Grilled pork with spring rolls, rice noodles, vegetables, herbs and fish sauce" },
+      "pho_bo": { "name": "Phở Bò", "desc": "Traditional beef noodle soup with onions and fresh herbs" },
+      "hu_tieu": { "name": "Hủ Tiếu", "desc": "Noodle soup with pork, prawns, spring rolls and bean sprouts" },
+      "bun_bo_hue": { "name": "Bún Bò Huế", "desc": "Spicy beef soup from Central Vietnam with rice noodles, chilli, sprouts and broccoli" },
+
+      "hu_tieu_chay": { "name": "Hủ Tiếu xào chua ngọt", "desc": "Tofu with tomatoes, pineapple and fresh vegetables in sweet-sour sauce" },
+      "rau_xao_chay": { "name": "Rau xào Chay", "desc": "Stir-fried seasonal vegetables with tofu and fresh herbs" },
+      "mi_xao_chay_v": { "name": "Mì xào Chay", "desc": "Stir-fried noodles with tofu and fresh vegetables" },
+      "tofu_curry": { "name": "Tofu Curry", "desc": "Tofu with fresh vegetables in coconut curry sauce. Served with rice" },
+
+      "ga_cari": { "name": "Gà Cari", "desc": "Breaded chicken with fresh vegetables in coconut curry sauce and lemongrass. Served with rice" },
+      "ga_chua_ngot": { "name": "Gà chiên chua ngọt", "desc": "Breaded chicken with vegetables, pineapple, ginger and sweet-sour sauce. Served with rice" },
+      "ga_thap_cam": { "name": "Gà xào rau thập cẩm", "desc": "Chicken with fresh vegetables in oyster sauce. Served with rice" },
+      "mi_xao_ga": { "name": "Mì xào Gà", "desc": "Stir-fried noodles with chicken strips, fresh vegetables, curry and onions" },
+
+      "heo_bat_bao": { "name": "Heo xào Bắt Bảo", "desc": "Pork with fresh vegetables and ginger in hoisin sauce. Served with rice" },
+      "heo_thap_cam": { "name": "Heo xào Thập Cẩm", "desc": "Stir-fried pork with fresh vegetables and oyster sauce. Served with rice" },
+
+      "bo_bat_bao": { "name": "Bò xào Bắt Bảo", "desc": "Beef with fresh vegetables, ginger and spring onions in hoisin sauce. Served with rice" },
+      "bo_thap_cam": { "name": "Bò xào rau thập cẩm", "desc": "Beef with fresh vegetables and oyster sauce. Served with rice" },
+
+      "vit_cari": { "name": "Vịt/Gà Cari", "desc": "Crispy duck or breaded chicken with fresh vegetables in coconut curry sauce and lemongrass. Served with rice" },
+      "vit_chua_ngot": { "name": "Vịt chua ngọt", "desc": "Crispy duck with fresh vegetables, pineapple and ginger in sweet-sour sauce. Served with rice" },
+      "vit_dau_phong": { "name": "Vịt sốt Dầu Phộng", "desc": "Crispy duck with cashews, fresh vegetables, peanut and saté sauce. Served with rice" },
+      "mi_vit": { "name": "Mì Vịt", "desc": "Crispy duck on noodles with fresh vegetables, curry and onions" },
+      "vit_mango": { "name": "Vịt Mango", "desc": "Crispy duck in homemade mango sauce with fresh vegetables" },
+      "vit_thap_cam": { "name": "Vịt Thập Cẩm", "desc": "Crispy duck with fresh vegetables in oyster sauce. Served with rice" },
+      "vit_bat_bao": { "name": "Vịt Bắt Bảo", "desc": "Crispy duck with fresh vegetables in hoisin sauce. Served with rice" },
+
+      "chum_chep": { "name": "Chưm Chép xào", "desc": "Mussels with chilli, basil, broccoli, spring onions, garlic and fish sauce. Served with rice" },
+      "tom_chua_ngot": { "name": "Tôm chiên chua ngọt", "desc": "Breaded king prawns in sweet-sour sauce, house style. Served with rice" },
+      "do_bien": { "name": "Đồ Biển", "desc": "Seafood (prawns, squid, fish balls, mussels) with vegetables, sambal, ginger and noodle sauce. Served with rice" },
+
+      "chuoi_chien": { "name": "Chuối chiên", "desc": "Fried banana" },
+      "chuoi_dua": { "name": "Chuối chiên nước dừa", "desc": "Fried banana with coconut milk" },
+      "dua_chien": { "name": "Dừa chiên", "desc": "Fried peaches" },
+
+      "m_mi_xao_chay": { "name": "Mì xào Chay", "desc": "Jade noodles with tofu and fresh vegetables (vegetarian)" },
+      "m_mi_xao_ga": { "name": "Mì xào Gà", "desc": "Jade noodles with chicken, vegetables, curry and onions" },
+      "m_pho_xao_ga": { "name": "Phở xào Gà", "desc": "Flat rice noodles with chicken, vegetables, curry and onions" },
+      "m_com_chien_ga": { "name": "Cơm chiên Gà", "desc": "Fried rice with chicken, vegetables, egg and onions" },
+      "m_ga_cari": { "name": "Gà Cari", "desc": "Chicken curry with vegetables and lemongrass. Served with rice" },
+      "m_ga_chua_ngot": { "name": "Gà chiên chua ngọt", "desc": "Breaded chicken with vegetables, pineapple, ginger and sweet-sour sauce, with rice" },
+      "m_ga_thap_cam": { "name": "Gà xào rau thập cẩm", "desc": "Chicken with vegetables in oyster sauce, with rice" },
+      "m_ga_bat_bao": { "name": "Gà xào Bắt Bảo", "desc": "Chicken with fresh vegetables and ginger in hoisin sauce, with rice" },
+      "m_bo_thap_cam": { "name": "Bò xào rau thập cẩm", "desc": "Beef with vegetables in oyster sauce, with rice" },
+      "m_vit_thap_cam": { "name": "Vịt Thập Cẩm", "desc": "Duck with fresh vegetables and oyster sauce, served with rice" },
+      "m_vit_cari": { "name": "Vịt/Gà Cari", "desc": "Crispy duck or breaded chicken in curry sauce. Served with rice" },
+      "m_vit_bat_bao": { "name": "Vịt Bắt Bảo", "desc": "Duck with fresh vegetables, mushrooms and ginger in hoisin sauce, with rice" },
+      "m_vit_chua_ngot": { "name": "Vịt chua ngọt", "desc": "Duck with vegetables, pineapple, ginger and sweet-sour sauce, with rice" }
+    }
+  },
+  "about_page": {
+    "label": "Our Story",
+    "title": "About Us",
+    "meaning_label": "The Meaning",
+    "meaning_title": "Anh & Em",
+    "meaning_subtitle": "Brother & Sister",
+    "story_p1": "The name of our restaurant stands for what defines us: family. 'Anh' means older brother, 'Em' means younger sister — together we represent the inseparable bond between siblings, between tradition and modernity, between Vietnam and our home in Forchheim.",
+    "story_p2": "Our parents came to Germany in the 1980s and brought the flavours of their homeland with them. At the family table we learned that good food is more than nourishment — it is love, memory, and belonging.",
+    "story_p3": "With Anh&Em we want to pass on exactly that feeling to you: authentic, honest, and from the heart.",
+    "photo_label": "Restaurant photo",
+    "values_label": "What Defines Us",
+    "values_title": "Our Values",
+    "values": [
+      { "title": "Fresh Ingredients", "desc": "We source our herbs and vegetables fresh every day. No preservatives, no flavour enhancers — just honest food.", "icon": "🌿" },
+      { "title": "Family Recipes", "desc": "Our recipes span three generations. From our grandmother in Saigon to our kitchen in Forchheim.", "icon": "📖" },
+      { "title": "Enjoy Together", "desc": "Vietnamese food is made for sharing. Our dishes bring people together — just like a family meal.", "icon": "🤝" },
+      { "title": "Handmade", "desc": "Every summer roll is hand-rolled, every broth simmered for hours. You can taste the difference.", "icon": "👐" }
+    ],
+    "philosophy_label": "Our Philosophy",
+    "philosophy_title": "From the Heart to the Plate",
+    "philosophy_p1": "Vietnamese cuisine is all about balance: sweet and sour, spicy and mild, crispy and soft. We cook the way our parents taught us — with patience, care, and the best ingredients we can find. Our Pho broth simmers for over 12 hours, our summer rolls are freshly rolled to order, and our herbs arrive at the table fresh every day.",
+    "philosophy_p2": "We believe: when you cook with love, you can taste it."
+  },
+  "contact_page": {
+    "label": "Visit Us",
+    "title": "Contact",
+    "find_us_label": "How to find us",
+    "find_us_title": "Directions & Contact",
+    "address_label": "Address",
+    "phone_label": "Phone",
+    "email_label": "Email",
+    "hours_label": "Opening Hours",
+    "hours": [
+      { "day": "Monday", "time": "Closed" },
+      { "day": "Tuesday – Friday", "time": "11:30 – 14:30 & 17:30 – 22:00" },
+      { "day": "Saturday", "time": "12:00 – 22:00" },
+      { "day": "Sunday & Holidays", "time": "12:00 – 21:00" }
+    ],
+    "closed": "Closed",
+    "map_label": "Google Maps",
+    "social_label": "Social Media",
+    "social_cta": "Follow us on Instagram",
+    "reserve_label": "Reservation",
+    "reserve_title": "Reserve a Table",
+    "reserve_desc": "Book your table conveniently online or simply give us a call.",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "date": "Date",
+      "time": "Time",
+      "guests": "Guests",
+      "person": "Guest",
+      "persons": "Guests",
+      "message": "Message",
+      "message_placeholder": "Special requests, allergies, occasion...",
+      "submit": "Request Reservation"
+    },
+    "success_title": "Thank You!",
+    "success_desc": "We have received your request and will get back to you shortly."
+  },
+  "footer": {
+    "desc": "Authentic Vietnamese family cuisine in Forchheim. Freshly prepared, served with love.",
+    "nav_label": "Navigation",
+    "contact_label": "Contact",
+    "rights": "All rights reserved.",
+    "imprint": "Imprint",
+    "privacy": "Privacy Policy"
+  }
+}
